@@ -1,0 +1,13 @@
+*.exe
+*.o
+*.obj
+*.dll
+
+build/
+cmake-build-debug/
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
